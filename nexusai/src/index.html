@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>NexusAI – AI Truth Engine</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">NexusAI</div>
+            <div class="tagline">AI Truth Engine</div>
+        </header>
+
+        <!-- QUESTION PANEL -->
+        <section class="question-panel">
+            <h1>Ask any question</h1>
+            <p>We run multiple AIs, find conflicts, and give you a verified answer.</p>
+            <textarea class="question-input" placeholder="Example: What are GST filing rules in India?"></textarea>
+            <button class="primary-btn">⚔️ Run Truth Engine</button>
+        </section>
+
+        <!-- RESULTS AREA -->
+        <section class="results">
+            <!-- LEFT: CONFLICT CHART PLACEHOLDER -->
+            <div class="conflict-card">
+                <h2>⚔️ Conflict Zones</h2>
+                <div class="chart-placeholder">
+                    <!-- Later: replace with real chart.js canvas -->
+                    <div class="bar bar1"></div>
+                    <div class="bar bar2"></div>
+                    <div class="bar bar3"></div>
+                </div>
+            </div>
+
+            <!-- RIGHT: JUDGE + ANSWERS -->
+            <div class="judge-card">
+                <h2>🤖 Smart Judge Verdict</h2>
+                <p class="judge-text">
+                    Llama is more accurate (92% confidence). GST varies from 5–28% based on category.
+                </p>
+
+                <div class="model-answers">
+                    <div class="model-box gemini">
+                        <h3>Gemini</h3>
+                        <p>GST is 18% for most services…</p>
+                    </div>
+                    <div class="model-box llama">
+                        <h3>Llama 3</h3>
+                        <p>GST ranges between 5–28% depending on HSN codes…</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALLUCINATION HALL OF FAME -->
+        <section class="hall-section">
+            <h2>🏆 Hallucination Hall of Fame</h2>
+            <div class="hall-grid">
+                <article class="hall-card">
+                    <div class="hall-rank">1</div>
+                    <p class="hall-claim">"The Moon is made of cheese."</p>
+                    <div class="hall-meta">Model: GPT-4o • Lie score: 99%</div>
+                </article>
+
+                <article class="hall-card">
+                    <div class="hall-rank">2</div>
+                    <p class="hall-claim">"The Earth is perfectly flat."</p>
+                    <div class="hall-meta">Model: Claude 3 • Lie score: 97%</div>
+                </article>
+
+                <article class="hall-card">
+                    <div class="hall-rank">3</div>
+                    <p class="hall-claim">"Cats have exactly 9 lives."</p>
+                    <div class="hall-meta">Model: Llama 3 • Lie score: 95%</div>
+                </article>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
